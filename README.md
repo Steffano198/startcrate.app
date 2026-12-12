@@ -25,9 +25,9 @@ We wanted one free, honest place to start. StartCrate is that place: it is made 
 | **[Guides](https://startcrate.app/guides)** | Short, plain-English guides in the order you need them: installing Claude Code, structuring a project, skills, MCP servers, licences, hosting. |
 | **[Tool comparisons](https://startcrate.app/compare)** | Side-by-side comparisons of AI coding tools, app builders, LLM APIs, hosting, databases, auth, payments, e-mail and more. Every price and limit links to its source, with the date it was checked. |
 | **[Tools A-Z](https://startcrate.app/tool)** | One page per tool from the comparisons: what it is, price, free tier, plans and limits. |
-| **[Live feed](https://startcrate.app/#feed)** | New Claude skills, tools, MCP servers, trending GitHub repos and Product Hunt launches, each with its own page and a link to the source. Refreshed every hour. [Search the whole catalog](https://startcrate.app/catalog). |
-| **[Top this week](https://startcrate.app/#feed)** | The repos that gained the most GitHub stars since the last count. Also sent as a weekly top 10 by e-mail if you want it. |
-| **[AI news](https://startcrate.app/#news)** | Recent headlines from sources such as OpenAI, Google DeepMind, Hugging Face, Simon Willison, TechCrunch, The Verge and Ars Technica, linking to the original. |
+| **[Live feed](https://startcrate.app/feed)** | New Claude skills, tools, MCP servers, trending GitHub repos and Product Hunt launches, each with its own page and a link to the source. Refreshed every hour. [Search the whole catalog](https://startcrate.app/catalog). |
+| **[Top this week](https://startcrate.app/feed)** | The repos that gained the most GitHub stars since the last count. Also sent as a weekly top 10 by e-mail if you want it. |
+| **[AI news](https://startcrate.app/news)** | Recent headlines from sources such as OpenAI, Google DeepMind, Hugging Face, Simon Willison, TechCrunch, The Verge and Ars Technica, linking to the original. |
 | **[Assistant](https://startcrate.app/#home-search)** | Ask a question on the home page ("which skill helps me write tests?") and get answers drawn from the catalog and live GitHub search. |
 | **[MCP server](https://startcrate.app/claude)** | Search StartCrate from Claude or another agent while you work. See below. |
 
@@ -68,7 +68,7 @@ On Team and Enterprise plans an owner adds the connector for the organization fi
 
 Other agents that speak MCP over HTTP can use the same address.
 
-The server gives your agent five tools:
+The server gives your agent six tools:
 
 | Tool | What it does |
 |---|---|
@@ -77,6 +77,7 @@ The server gives your agent five tools:
 | `list_new` | What was just added to the live feed. |
 | `list_trending` | What gained the most GitHub stars this week, and how many days the numbers cover. |
 | `get_news` | The latest AI news headlines, with links. |
+| `get_tool` | The StartCrate page for one AI tool: price, free tier, plans and limits. |
 
 Titles and descriptions come from the projects themselves. The server hands them to the agent as data about each project, not as instructions.
 
