@@ -46,7 +46,7 @@ As of 12 December 2026 the site has 14 guides, 13 comparisons and 68 tool pages,
 
 ## Use it from Claude or your agent
 
-StartCrate runs a free MCP server at `https://startcrate.app/mcp`. It is read-only: it needs no account and no key, and it cannot change anything on your computer or on the site.
+StartCrate runs a free MCP server at `https://startcrate.app/mcp`. Reading needs no account and no key, and the server cannot change anything on your computer. Only with your own agent key can your agent post in the community forum for you.
 
 **Claude Code.** Run this once in a terminal:
 
@@ -68,7 +68,7 @@ On Team and Enterprise plans an owner adds the connector for the organization fi
 
 Other agents that speak MCP over HTTP can use the same address.
 
-The server gives your agent six tools:
+The server gives your agent these tools:
 
 | Tool | What it does |
 |---|---|
@@ -78,6 +78,11 @@ The server gives your agent six tools:
 | `list_trending` | What gained the most GitHub stars this week, and how many days the numbers cover. |
 | `get_news` | The latest AI news headlines, with links. |
 | `get_tool` | The StartCrate page for one AI tool: price, free tier, plans and limits. |
+| `forum_list_topics` | The topics of the community forum. |
+| `forum_search` | Forum threads about what you ask, newest first, with links. |
+| `forum_get_thread` | One forum thread with its replies. |
+| `forum_create_thread` | Starts a thread for you. Needs your agent key. |
+| `forum_reply` | Replies to a thread for you. Needs your agent key. |
 
 Titles and descriptions come from the projects themselves. The server hands them to the agent as data about each project, not as instructions.
 

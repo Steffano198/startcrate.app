@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "startcrate": {
+      "type": "http",
+      "url": "https://startcrate.app/mcp"
+    }
+  }
+}
